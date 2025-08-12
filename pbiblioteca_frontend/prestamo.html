@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desarrollo de prestamos</title>
+    <link rel="stylesheet" href="static/css/styles.css">
+</head>
+<body>
+    <div id="navbar-include"></div>
+    <div class="container-form">
+        <h1>Sistema de Préstamos Biblioteca</h1>
+        <form action="#" method="post">
+            <div class="form-group">
+                <label for="fecha">Fecha y Hora:</label>
+                <input type="datetime-local" id="fecha" name="fecha" required>
+            </div>
+            
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="tipo-solicitante">Tipo de Solicitante:</label>
+                    <select id="tipo-solicitante" name="tipo-solicitante" required>
+                        <option value="">Seleccione...</option>
+                        <option value="instructor">Instructor</option>
+                        <option value="aprendiz">Aprendiz</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="nombre-solicitante">Nombre del Solicitante:</label>
+                    <input type="text" id="nombre-solicitante" name="nombre-solicitante" required>
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label for="ambiente">Ambiente de Destino:</label>
+                <input type="text" id="ambiente" name="ambiente" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="elemento">Elemento a Prestar:</label>
+                <select id="elemento" name="elemento" required>
+                    <option value="">Seleccione...</option>
+                    <option value="mouse">Mouse</option>
+                    <option value="video-beam">Video Beam</option>
+                    <option value="cable-hdmi">Cable HDMI</option>
+                    <option value="diademas">Diademas</option>
+                    <option value="portatil">Portátil</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="ambiente">Serie del equipo:</label>
+                <input type="number" id="serie" name="serie" required>
+            </div>
+            
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="nombre-entrega">Nombre de quien Entrega:</label>
+                    <input type="text" id="nombre-entrega" name="nombre-entrega" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="nombre-recibe">Nombre de quien Recibe:</label>
+                    <input type="text" id="nombre-recibe" name="nombre-recibe" required>
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label for="observaciones">Observaciones:</label>
+                <input type="text" id="observaciones" name="observaciones">
+            </div>
+            
+            <button type="submit">Registrar Préstamo</button>
+        </form>
+    </div>
+    <div id="footer-include"></div>
+    <script src="static/js/main.js"></script>
+</body>
+</html>

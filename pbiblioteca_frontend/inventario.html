@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Inventario</title>
+    <link rel="stylesheet" href="static/css/styles.css">
+</head>
+<body>
+    <div id="navbar-include"></div>
+    <div class="container-inventario">
+        <h1>Gestión de Inventario</h1>
+        
+        <div class="inventory-actions">
+            <div class="search-box">
+                <input type="text" placeholder="Buscar productos...">
+            </div>
+            <a class="add-btn" href="añadir_producto.html">
+                <span>+</span> Agregar nuevo elemento
+            </a>
+        </div>
+        
+        <table class="inventory-table">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Producto</th>
+                    <th>Categoría</th>
+                    <th>Cantidad</th>
+                    <th>Estado</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>INV-001</td>
+                    <td>Laptop HP ProBook</td>
+                    <td>Equipos</td>
+                    <td>15</td>
+                    <td><span class="status status-available">Disponible</span></td>
+                    <td>
+                        <button class="action-btn edit-btn" title="Editar">✏️</button>
+                        <button class="action-btn delete-btn" title="Eliminar">🗑️</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>INV-002</td>
+                    <td>Proyector Epson</td>
+                    <td>Audiovisual</td>
+                    <td>8</td>
+                    <td><span class="status status-available">Disponible</span></td>
+                    <td>
+                        <button class="action-btn edit-btn" title="Editar">✏️</button>
+                        <button class="action-btn delete-btn" title="Eliminar">🗑️</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>INV-003</td>
+                    <td>Cable HDMI 2m</td>
+                    <td>Accesorios</td>
+                    <td>3</td>
+                    <td><span class="status status-low">Bajo Stock</span></td>
+                    <td>
+                        <button class="action-btn edit-btn" title="Editar">✏️</button>
+                        <button class="action-btn delete-btn" title="Eliminar">🗑️</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>INV-004</td>
+                    <td>Tablet Samsung</td>
+                    <td>Equipos</td>
+                    <td>0</td>
+                    <td><span class="status status-out">Agotado</span></td>
+                    <td>
+                        <button class="action-btn edit-btn" title="Editar">✏️</button>
+                        <button class="action-btn delete-btn" title="Eliminar">🗑️</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>INV-005</td>
+                    <td>Mouse Inalámbrico</td>
+                    <td>Periféricos</td>
+                    <td>22</td>
+                    <td><span class="status status-available">Disponible</span></td>
+                    <td>
+                        <button class="action-btn edit-btn" title="Editar">✏️</button>
+                        <button class="action-btn delete-btn" title="Eliminar">🗑️</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div class="pagination">
+            <button disabled>Anterior</button>
+            <button class="active">1</button>
+            <button>2</button>
+            <button>3</button>
+            <button>Siguiente</button>
+        </div>
+    </div>
+
+    <div id="footer-include"></div>
+    <script src="static/js/main.js"></script>
+</body>
+</html>

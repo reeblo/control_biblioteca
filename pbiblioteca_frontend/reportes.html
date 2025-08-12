@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reportes - Biblioteca CDATH</title>
+    <link rel="stylesheet" href="static/css/styles.css">
+</head>
+<body>
+    <div id="navbar-include"></div>
+    
+    <div class="container-reportes">
+        <h1>Reportes de Préstamos</h1>
+        
+        <div class="filtros-reportes">
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="fecha-inicio">Fecha de Inicio</label>
+                    <input type="date" id="fecha-inicio" name="fecha-inicio">
+                </div>
+                <div class="form-group">
+                    <label for="fecha-fin">Fecha de Fin</label>
+                    <input type="date" id="fecha-fin" name="fecha-fin">
+                </div>
+            </div>
+            
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="tipo-elemento">Tipo de Elemento</label>
+                    <select id="tipo-elemento" name="tipo-elemento">
+                        <option value="">Todos los elementos</option>
+                        <option value="portatil">Portátil</option>
+                        <option value="tablet">Tablet</option>
+                        <option value="proyector">Proyector</option>
+                        <option value="camara">Cámara</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="estado">Estado</label>
+                    <select id="estado" name="estado">
+                        <option value="">Todos los estados</option>
+                        <option value="activo">Activo</option>
+                        <option value="devuelto">Devuelto</option>
+                        <option value="atrasado">Atrasado</option>
+                    </select>
+                </div>
+            </div>
+            
+            <button id="generar-reporte" class="btn-generar">Generar Reporte</button>
+            <button id="exportar-excel" class="btn-exportar">Exportar a Excel</button>
+        </div>
+        
+        <div class="resultados-reportes">
+            <div class="resumen-estadisticas">
+                <div class="estadistica-card">
+                    <h3>Préstamos Totales</h3>
+                    <p class="numero">124</p>
+                </div>
+                <div class="estadistica-card">
+                    <h3>En Curso</h3>
+                    <p class="numero">28</p>
+                </div>
+                <div class="estadistica-card">
+                    <h3>Atrasados</h3>
+                    <p class="numero">5</p>
+                </div>
+                <div class="estadistica-card">
+                    <h3>Elemento más solicitado</h3>
+                    <p class="numero">Portátil (45%)</p>
+                </div>
+            </div>
+            
+            <table class="reporte-table">
+                <thead>
+                    <tr>
+                        <th>ID Préstamo</th>
+                        <th>Elemento</th>
+                        <th>Usuario</th>
+                        <th>Fecha Préstamo</th>
+                        <th>Fecha Devolución</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>PR-2023-045</td>
+                        <td>Portátil HP EliteBook</td>
+                        <td>Juan Pérez</td>
+                        <td>15/10/2023</td>
+                        <td>20/10/2023</td>
+                        <td><span class="status status-devuelto">Devuelto</span></td>
+                    </tr>
+                    <tr>
+                        <td>PR-2023-046</td>
+                        <td>Tablet Samsung Galaxy</td>
+                        <td>María Gómez</td>
+                        <td>16/10/2023</td>
+                        <td>23/10/2023</td>
+                        <td><span class="status status-activo">En curso</span></td>
+                    </tr>
+                    <tr>
+                        <td>PR-2023-047</td>
+                        <td>Proyector Epson</td>
+                        <td>Carlos Rodríguez</td>
+                        <td>17/10/2023</td>
+                        <td>18/10/2023</td>
+                        <td><span class="status status-atrasado">Atrasado</span></td>
+                    </tr>
+                    <!-- Más filas de ejemplo -->
+                </tbody>
+            </table>
+            
+            <div class="pagination">
+                <button>&laquo;</button>
+                <button class="active">1</button>
+                <button>2</button>
+                <button>3</button>
+                <button>&raquo;</button>
+            </div>
+        </div>
+    </div>
+    
+    <div id="footer-include"></div>
+    <script src="static/js/main.js"></script>
+</body>
+</html>
